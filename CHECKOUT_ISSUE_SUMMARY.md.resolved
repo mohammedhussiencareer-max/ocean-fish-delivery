@@ -1,0 +1,49 @@
+# Checkout Step 3 Layout Issue Summary
+
+## The Problem
+On the Checkout page, **Step 3 (Payment)** cards appear **not centered** on mobile devices, showing a horizontal shift (extra space on the left in RTL). This is inconsistent with Step 1 and Step 2, which are correctly centered.
+
+## Symptoms
+- Cards in Step 3 look "cut off" or shifted to the right.
+- Users can "swipe" the page horizontally (horizontal overflow), even though they shouldn't be able to.
+- Occurs primarily on mobile viewports.
+
+## Attempted Fixes & Investigation
+We performed the following actions to diagnose and fix the issue:
+
+### 1. Global Overflow Fix
+- **Action:** Added `overflow-x: hidden` to [html](file:///c:/Users/UTD/Desktop/ocean-fish-delivery/dist/public/index.html) and `body` in [client/src/index.css](file:///c:/Users/UTD/Desktop/ocean-fish-delivery/client/src/index.css).
+- **Goal:** To physically prevent the browser from scrolling horizontally.
+- **Result:** Did not solve the visual alignment issue of the cards themselves.
+
+### 2. Floating Elements
+- **Action:** Identified that the **WhatsApp Floating Button** and **Background Bubbles** (animated circles) might be pushing the layout width.
+- **Fix:** Hent background bubbles on mobile (`hidden md:block` in [Checkout.tsx](file:///c:/Users/UTD/Desktop/ocean-fish-delivery/client/src/pages/Checkout.tsx)).
+- **Result:** Reduced potential for overflow, but cards remained off-center.
+
+### 3. Navigation Buttons
+- **Action:** The "Confirm Order" button has long text. We changed the button layout from `flex-row` to `grid-cols-1` (stacked) on mobile in [Checkout.tsx](file:///c:/Users/UTD/Desktop/ocean-fish-delivery/client/src/pages/Checkout.tsx).
+- **Goal:** To ensure the buttons don't force the container to be wider than the screen.
+- **Result:** Buttons now look better, but the parent card alignment is still off.
+
+### 4. Browser Diagnostics
+- **Findings:**
+    - Step 1 and 2 containers have the same CSS classes as Step 3 (`space-y-6`).
+    - Diagnostic scripts showed a ~9px overflow.
+    - `w-full` on Payment Method buttons was suspected but looks standard.
+
+## Recommended Next Steps
+For the next session, focus on these specific areas:
+
+1. **`AnimatePresence` / `motion.div` Width:**
+   - The transition animation (`x: 50` to `x: 0`) might be calculating width incorrectly during the render of Step 3. Try temporarily disabling animations to see if it snaps to center.
+
+2. **Payment Method Button Content:**
+   - The internal content of the payment buttons (Icon + Text + Checkmark) might be forcing a minimum width that exceeds small mobile screens (e.g., 320px-360px).
+   - **Test:** Add `min-w-0` to flex children inside the button to allow shrinking.
+
+3. **Card Container Padding:**
+   - Check if the `p-4 sm:p-6` padding on the Step 3 card, combined with a fixed width child, is causing the blow-out.
+
+4. **Inspector Mode (Remote Debugging):**
+   - Connect a real Android device via USB debugging (chrome://inspect) to see exactly which DOM element is hanging off the edge.

@@ -1,0 +1,18 @@
+<svg viewBox="0 0 200 80" xmlns="http://www.w3.org/2000/svg">
+  <!-- Dolphin Icon -->
+  <g id="dolphin">
+    <path d="M 40 40 Q 50 30 60 35 Q 70 40 75 50 Q 70 45 60 45 Q 50 45 40 50 Z" fill="#17A2B8"/>
+    <path d="M 60 35 Q 70 25 80 30 Q 85 35 85 45 Q 80 40 70 40 Q 65 40 60 42 Z" fill="#0D7A8F"/>
+    <circle cx="75" cy="38" r="2" fill="#003D5C"/>
+  </g>
+  
+  <!-- Text: OCEAN -->
+  <text x="100" y="55" font-family="Montserrat, sans-serif" font-size="36" font-weight="bold" fill="#1A5276">
+    OCEAN
+  </text>
+  
+  <!-- Arabic Text: أوشن -->
+  <text x="100" y="72" font-family="Cairo, sans-serif" font-size="14" fill="#0D7A8F" text-anchor="start">
+    أوشن - توصيل الأسماك
+  </text>
+</svg>

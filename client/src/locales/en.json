@@ -1,0 +1,188 @@
+{
+    "common": {
+        "home": "Home",
+        "menu": "Fresh Catch",
+        "sides": "Side Dishes",
+        "track": "Track Order",
+        "profile": "My Account",
+        "cart": "My Cart",
+        "search": "Search for a product...",
+        "addToCart": "Add to Cart",
+        "checkout": "Checkout",
+        "total": "Total",
+        "currency": "EGP",
+        "loading": "Loading...",
+        "error": "An error occurred",
+        "success": "Success",
+        "viewAll": "View All",
+        "viewMore": "View More",
+        "back": "Back",
+        "close": "Close",
+        "save": "Save",
+        "cancel": "Cancel",
+        "confirm": "Confirm",
+        "delete": "Delete",
+        "edit": "Edit",
+        "lightMode": "Enable Light Mode",
+        "darkMode": "Enable Dark Mode"
+    },
+    "home": {
+        "hero": {
+            "title": "The Finest Seafood",
+            "subtitle": "From the Fisherman to Your Door",
+            "description": "Fresh daily catch from Alexandria's coasts, cleaned and prepared to your liking",
+            "cta": "Order Now"
+        },
+        "features": {
+            "fresh": "Today's Catch",
+            "freshDesc": "Fresh fish daily",
+            "delivery": "Fast Delivery",
+            "deliveryDesc": "Within 45 minutes",
+            "quality": "Quality Guaranteed",
+            "qualityDesc": "Money-back guarantee"
+        },
+        "sections": {
+            "featured": "Most Popular",
+            "categories": "Categories",
+            "testimonials": "Customer Reviews"
+        }
+    },
+    "menu": {
+        "title": "Fish Menu",
+        "search": "Search menu...",
+        "filter": "Filter",
+        "sort": "Sort",
+        "sortOptions": {
+            "popular": "Most Popular",
+            "rating": "Top Rated",
+            "priceLow": "Price: Low to High",
+            "priceHigh": "Price: High to Low"
+        },
+        "priceRange": {
+            "all": "All",
+            "under100": "Under 100",
+            "100to200": "100-200",
+            "over200": "Over 200"
+        },
+        "categories": {
+            "all": "All",
+            "fresh": "Fresh Fish",
+            "grilled": "Grilled",
+            "fried": "Fried",
+            "seafood": "Seafood",
+            "special": "Special Dishes"
+        },
+        "cookingMethods": {
+            "grilled": "Grilled",
+            "fried": "Fried",
+            "sengari": "Sengari",
+            "tagine": "Tagine",
+            "fillet": "Fillet",
+            "shrimp": "Shrimp"
+        },
+        "clearFilters": "Clear Filters",
+        "results": "results",
+        "noResults": "No results found"
+    },
+    "product": {
+        "addedToCart": "{{name}} added to cart",
+        "outOfStock": "Out of Stock",
+        "inStock": "In Stock",
+        "rating": "rating",
+        "reviews": "reviews",
+        "todaysCatch": "Today's Catch",
+        "weight": "Select Weight",
+        "cleaning": "Cleaning Method",
+        "cooking": "Cooking Method",
+        "extras": "Extras",
+        "crossSell": "Goes well with this dish",
+        "quantity": "Quantity",
+        "description": "Description",
+        "nutrition": "Nutritional Information",
+        "related": "Similar Products",
+        "customerReviews": "Customer Reviews",
+        "basedOn": "Based on {{count}} reviews",
+        "qualityGuarantee": "Quality and taste guaranteed or your money back",
+        "badges": {
+            "omega3": "Rich in Omega-3",
+            "spicy": "Spicy",
+            "glutenFree": "Gluten Free"
+        },
+        "weightOptions": {
+            "half": "Half Kilo",
+            "1kg": "1 Kilo",
+            "2kg": "2 Kilos",
+            "3kg": "3 Kilos"
+        }
+    },
+    "cart": {
+        "title": "Shopping Cart",
+        "empty": "Your cart is empty",
+        "emptyDesc": "Add some fresh fish!",
+        "browseMenu": "Browse Menu",
+        "subtotal": "Subtotal",
+        "delivery": "Delivery",
+        "free": "Free",
+        "total": "Total",
+        "checkout": "Checkout",
+        "continueShopping": "Continue Shopping"
+    },
+    "checkout": {
+        "title": "Checkout",
+        "customerInfo": "Customer Information",
+        "name": "Name",
+        "phone": "Phone Number",
+        "address": "Address",
+        "notes": "Additional Notes",
+        "payment": "Payment Method",
+        "cash": "Cash on Delivery",
+        "card": "Credit Card",
+        "orderSummary": "Order Summary",
+        "placeOrder": "Place Order",
+        "processing": "Processing order..."
+    },
+    "tracking": {
+        "title": "Track Your Order",
+        "searchOrder": "Search Order",
+        "orderNumber": "Order Number",
+        "phoneNumber": "Phone Number",
+        "search": "Search",
+        "status": {
+            "pending": "Pending",
+            "confirmed": "Confirmed",
+            "preparing": "Preparing",
+            "shipping": "On The Way",
+            "delivered": "Delivered"
+        },
+        "eta": {
+            "shipping": "Estimated time: 30-45 minutes",
+            "preparing": "Estimated time: 45-60 minutes",
+            "delivered": "Successfully delivered!"
+        },
+        "notFound": "Order not found. Please check the number and try again.",
+        "orderDetails": "Order Details",
+        "deliveryAddress": "Delivery Address"
+    },
+    "profile": {
+        "title": "My Account",
+        "welcome": "Welcome",
+        "orders": "My Orders",
+        "addresses": "My Addresses",
+        "favorites": "Favorites",
+        "settings": "Settings",
+        "logout": "Log Out",
+        "noOrders": "No previous orders",
+        "reorder": "Reorder"
+    },
+    "footer": {
+        "about": "About Ocean",
+        "aboutDesc": "We deliver the finest fresh seafood from Alexandria to your doorstep",
+        "links": "Quick Links",
+        "contact": "Contact Us",
+        "phone": "Phone",
+        "email": "Email",
+        "address": "Address",
+        "followUs": "Follow Us",
+        "rights": "All Rights Reserved"
+    }
+}

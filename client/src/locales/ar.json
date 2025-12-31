@@ -1,0 +1,188 @@
+{
+    "common": {
+        "home": "الرئيسية",
+        "menu": "الصيد الطازج",
+        "sides": "الجانبيات",
+        "track": "تتبع طلبك",
+        "profile": "حسابي",
+        "cart": "صندوقي",
+        "search": "ابحث عن منتج...",
+        "addToCart": "أضف إلى صندوقي",
+        "checkout": "إتمام الطلب",
+        "total": "الإجمالي",
+        "currency": "جنيه",
+        "loading": "جاري التحميل...",
+        "error": "حدث خطأ",
+        "success": "تم بنجاح",
+        "viewAll": "عرض الكل",
+        "viewMore": "عرض المزيد",
+        "back": "رجوع",
+        "close": "إغلاق",
+        "save": "حفظ",
+        "cancel": "إلغاء",
+        "confirm": "تأكيد",
+        "delete": "حذف",
+        "edit": "تعديل",
+        "lightMode": "تفعيل الوضع الفاتح",
+        "darkMode": "تفعيل الوضع الداكن"
+    },
+    "home": {
+        "hero": {
+            "title": "أطيب أسماك البحر",
+            "subtitle": "من الصياد لباب بيتك",
+            "description": "صيد طازج يومياً من سواحل الإسكندرية، منظف ومجهز حسب طلبك",
+            "cta": "اطلب الآن"
+        },
+        "features": {
+            "fresh": "صيد اليوم",
+            "freshDesc": "أسماك طازجة يومياً",
+            "delivery": "توصيل سريع",
+            "deliveryDesc": "خلال 45 دقيقة",
+            "quality": "جودة مضمونة",
+            "qualityDesc": "ضمان استرجاع الأموال"
+        },
+        "sections": {
+            "featured": "الأكثر طلباً",
+            "categories": "التصنيفات",
+            "testimonials": "آراء العملاء"
+        }
+    },
+    "menu": {
+        "title": "قائمة الأسماك",
+        "search": "ابحث في القائمة...",
+        "filter": "فلترة",
+        "sort": "ترتيب",
+        "sortOptions": {
+            "popular": "الأكثر طلباً",
+            "rating": "الأعلى تقييماً",
+            "priceLow": "السعر: الأقل",
+            "priceHigh": "السعر: الأعلى"
+        },
+        "priceRange": {
+            "all": "الكل",
+            "under100": "أقل من 100",
+            "100to200": "100-200",
+            "over200": "أكثر من 200"
+        },
+        "categories": {
+            "all": "الكل",
+            "fresh": "أسماك طازجة",
+            "grilled": "مشويات",
+            "fried": "مقليات",
+            "seafood": "سي فود",
+            "special": "أطباق خاصة"
+        },
+        "cookingMethods": {
+            "grilled": "مشوي",
+            "fried": "مقلي",
+            "sengari": "سنجاري",
+            "tagine": "طاجن",
+            "fillet": "فيليه",
+            "shrimp": "جمبري"
+        },
+        "clearFilters": "مسح الفلاتر",
+        "results": "نتيجة",
+        "noResults": "لا توجد نتائج"
+    },
+    "product": {
+        "addedToCart": "تم إضافة {{name}} للصندوق",
+        "outOfStock": "غير متوفر",
+        "inStock": "متوفر",
+        "rating": "تقييم",
+        "reviews": "مراجعة",
+        "todaysCatch": "صيد اليوم",
+        "weight": "اختر الوزن",
+        "cleaning": "طريقة التنظيف",
+        "cooking": "طريقة الطهي",
+        "extras": "إضافات",
+        "crossSell": "يُفضل مع هذا الطبق",
+        "quantity": "الكمية",
+        "description": "الوصف التفصيلي",
+        "nutrition": "القيمة الغذائية",
+        "related": "منتجات مشابهة",
+        "customerReviews": "تقييمات العملاء",
+        "basedOn": "بناءً على {{count}} مراجعة",
+        "qualityGuarantee": "ضمان الجودة والطعم أو استرجاع أموالك",
+        "badges": {
+            "omega3": "غني بأوميجا 3",
+            "spicy": "حار",
+            "glutenFree": "خالي من الجلوتين"
+        },
+        "weightOptions": {
+            "half": "نصف كيلو",
+            "1kg": "كيلو",
+            "2kg": "2 كيلو",
+            "3kg": "3 كيلو"
+        }
+    },
+    "cart": {
+        "title": "صندوق التسوق",
+        "empty": "صندوقك فارغ",
+        "emptyDesc": "أضف بعض الأسماك الطازجة!",
+        "browseMenu": "تصفح القائمة",
+        "subtotal": "المجموع الفرعي",
+        "delivery": "التوصيل",
+        "free": "مجاني",
+        "total": "الإجمالي",
+        "checkout": "إتمام الطلب",
+        "continueShopping": "متابعة التسوق"
+    },
+    "checkout": {
+        "title": "إتمام الطلب",
+        "customerInfo": "بيانات العميل",
+        "name": "الاسم",
+        "phone": "رقم الهاتف",
+        "address": "العنوان",
+        "notes": "ملاحظات إضافية",
+        "payment": "طريقة الدفع",
+        "cash": "الدفع عند الاستلام",
+        "card": "بطاقة ائتمان",
+        "orderSummary": "ملخص الطلب",
+        "placeOrder": "تأكيد الطلب",
+        "processing": "جاري معالجة الطلب..."
+    },
+    "tracking": {
+        "title": "تتبع طلبك",
+        "searchOrder": "البحث عن طلب",
+        "orderNumber": "رقم الطلب",
+        "phoneNumber": "رقم الهاتف",
+        "search": "بحث",
+        "status": {
+            "pending": "قيد الانتظار",
+            "confirmed": "تم التأكيد",
+            "preparing": "جاري التحضير",
+            "shipping": "في الطريق",
+            "delivered": "تم التوصيل"
+        },
+        "eta": {
+            "shipping": "الوقت المتبقي: 30-45 دقيقة",
+            "preparing": "الوقت المتبقي: 45-60 دقيقة",
+            "delivered": "تم التوصيل بنجاح!"
+        },
+        "notFound": "لم يتم العثور على الطلب. تأكد من الرقم وحاول مرة أخرى.",
+        "orderDetails": "تفاصيل الطلب",
+        "deliveryAddress": "عنوان التوصيل"
+    },
+    "profile": {
+        "title": "حسابي",
+        "welcome": "مرحباً",
+        "orders": "طلباتي",
+        "addresses": "عناويني",
+        "favorites": "المفضلة",
+        "settings": "الإعدادات",
+        "logout": "تسجيل الخروج",
+        "noOrders": "لا توجد طلبات سابقة",
+        "reorder": "إعادة الطلب"
+    },
+    "footer": {
+        "about": "عن أوشن",
+        "aboutDesc": "نوصل أطيب أسماك البحر الطازجة من الإسكندرية لباب بيتك",
+        "links": "روابط سريعة",
+        "contact": "تواصل معنا",
+        "phone": "الهاتف",
+        "email": "البريد الإلكتروني",
+        "address": "العنوان",
+        "followUs": "تابعنا",
+        "rights": "جميع الحقوق محفوظة"
+    }
+}
